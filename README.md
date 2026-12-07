@@ -4,7 +4,7 @@
 
 ### Full-Stack & AI Developer · Next.js · Python · Flutter
 
-*I build and ship real products: a platform with **100k+ users**, an Android app with **10k+ downloads**, and an open-source AI video engine.*
+*I build and ship real products: a platform with **100k+ users**, an Android app with **15k+ downloads**, and an open-source AI video engine.*
 
 <br>
 
@@ -26,7 +26,7 @@ I like turning messy problems into working products, and I take ownership of the
 
 ## 📊 Impact at a Glance
 
-| 👥 **100k+** | 📱 **10k+** | 🎬 **16k+** | ⚡ **120 req/min** |
+| 👥 **100k+** | 📱 **15k+** | 🎬 **16k+** | ⚡ **120 req/min** |
 |:---:|:---:|:---:|:---:|
 | users on my production platform | Google Play downloads | subscribers on my YouTube channel | Redis rate limiter across serverless instances |
 
@@ -59,7 +59,7 @@ An end-to-end pipeline that turns a long-form video URL into a **published YouTu
 ---
 
 ### 📱 MCPE Shaders and Textures: Android App
-A cross-platform Flutter app on [Google Play](https://play.google.com/store/apps/details?id=com.piglixmcmods.app) with **10k+ downloads**, connected to the website's backend through its API.
+A cross-platform Flutter app on [Google Play](https://play.google.com/store/apps/details?id=com.piglixmcmods.app) with **15k+ downloads**, connected to the website's backend through its API.
 
 - **Offline caching** with SQLite
 - **Push notifications** with Firebase Cloud Messaging
